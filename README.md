@@ -14,7 +14,7 @@ M.Sc. Artificial Intelligence student in Berlin. I build chatbots, NLP pipelines
 | [**Natural-Language-Processing**](https://github.com/anujag12/Natural-Language-Processing) | Finds unhappy customers in 22,641 clothing reviews: TF-IDF, fine-tuned DistilBERT, embedding retrieval, fairness check, Gradio demo | DistilBERT 0.855 macro F1 over 4 seeds, against 0.805 for Logistic Regression on the same data |
 | [**grocery-demand-planning**](https://github.com/anujag12/grocery-demand-planning) | 7-day demand forecast for 70 store-department series (Walmart M5), order quantities and a Gradio dashboard | 8.90% WAPE against 11.36% for a 4-week average; simulated cost 21% to 23% lower |
 | [**Predictive-Modelling-for-Credit-Card-Default-**](https://github.com/anujag12/Predictive-Modelling-for-Credit-Card-Default-) | Six classifiers on 34,788 clients, tuned Random Forest, SHAP | Gradient Boosting best (AUC-ROC 0.777); latest repayment status (PAY_0) is the top predictor |
-| [**household-energy-forecasting**](https://github.com/anujag12/household-energy-forecasting) | Hourly household power forecasting, four regressors compared on a chronological split | |
+| [**household-energy-forecasting**](https://github.com/anujag12/household-energy-forecasting) | Hourly household power forecasting, four regressors compared on a chronological split | Gradient Boosting best (RMSE 0.649 vs 0.713 for linear regression); calendar features only, so R² is modest (0.21) |
 
 
 Each project README states the results, how to run it, and its limits.
