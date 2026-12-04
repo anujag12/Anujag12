@@ -4,7 +4,7 @@ M.Sc. Artificial Intelligence student in Berlin. I build chatbots, NLP pipelines
 
 **Looking for:** a Werkstudent role (20 hours a week, available now) in NLP, conversational AI, machine learning or data science.
 
-[LinkedIn](https://www.linkedin.com/in/anuj-agrahari-24102b212/)
+[LinkedIn](https://www.linkedin.com/in/anuj-agrahari/)
 
 ## Projects
 
